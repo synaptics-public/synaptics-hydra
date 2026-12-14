@@ -78,6 +78,10 @@ document format.
 
 ---
 
+:point_right: Catch my upcoming talk on Hydra with RISC-V at the [RISC-V Summit North America 2027](https://riscvnasummit.com/2027) in San Francisco! :point_left:
+
+---
+
 Questions, inquiries, and comments are always welcome!
 
 Thank you,
